@@ -1,13 +1,68 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
     monospace;
+}
+.header {
+  font-size: xx-large;
+  color: #ea8306;
+  font-style: oblique;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.friendList {
+  margin: 20px;
+  padding: 30px;
+  background: #fbf9c3;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 10px;
+}
+.friend {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.friend img {
+  border-radius: 50%;
+}
+.bill {
+  margin-top: 10px;
+  margin-left: 20px;
+  padding: 10px;
+  background: #c7c121;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 10px;
+}
+.spllit button,
+.friendList button {
+  background: #ea8306;
+  cursor: pointer;
+  margin-left: 5px;
+  border: none;
+  padding: 5px;
+  border-radius: 5px;
 }
